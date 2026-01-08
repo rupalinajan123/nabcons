@@ -1,0 +1,126 @@
+.site-top .container-fluid {
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+.top-bar.highlight {
+    background: #116d4e;
+}
+
+
+.about-pattern {
+    background: #fff;
+    text-align: center;
+    border-bottom: 2px solid #f4f6fe;
+    background: linear-gradient(180deg, rgb(255 255 255) 0%, rgb(252 252 255) 100%);
+}
+
+.banner-title {
+    margin-bottom: 0;
+    border-bottom: 1px solid #fff;
+    padding-bottom: 10px;
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.inner-breadcrumb {
+    position: relative;
+    background-color: transparent;
+}
+
+.breadcrumb {
+    float: none;
+    margin: 1.2em auto;
+    display: block;
+    text-align: center;
+}
+
+.breadcrumb li {
+    display: inline-block;
+}
+
+.breadcrumb li,
+.breadcrumb li a {
+    color: #fff;
+}
+
+.banner-area:after {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+p {
+    line-height: 24px;
+    text-align: justify;
+}
+
+
+/* .wrapper.inner-body {
+    padding: 50px 0 100px;
+} */
+
+.imgshadow {
+    border: 5px solid #fff;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+.table-bordered td.bggrey {
+    background-color: #f3f3f3;
+    font-weight: bold;
+    width: 25%;
+}
+
+.drkgrn {
+    color: #025e3f;
+}
+
+.timeline .drkgrn {
+    text-align: center !important;
+}
+
+.table td {
+    padding: 0.2rem 0.75rem
+}
+
+.listing {
+    padding-left: 20px;
+    margin-top: 5px
+}
+
+.listing li {
+    list-style: none;
+    position: relative;
+    display: block;
+    padding-left: 20px;
+}
+
+.listing li::before {
+    font-family: 'FontAwesome';
+    content: "\f101";
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    color: #e30145;
+}
+
+.mb-0 {
+    margin-bottom: 0;
+}
+
+.inner-body .column-title.title-small {
+    font-size: 32px;
+}
+
+.quote {
+    background-color: #f3d887;
+    padding: 15px;
+}
+
+.feature-project ul li:last-child {
+    border-bottom: none;
+}
+
+.dropdown-menu {
+    background: rgba(0, 62, 41, 0.85);
+}
+

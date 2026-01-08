@@ -1,0 +1,20 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2022-11-08 12:05:38 --> Severity: Notice --> Undefined variable: all_employement_access /var/www/html/application/views/admin/layout/admin_sidebar.php 91
+ERROR - 2022-11-08 12:06:18 --> Severity: Notice --> Undefined variable: all_employement_access /var/www/html/application/views/admin/layout/admin_sidebar.php 91
+ERROR - 2022-11-08 12:07:21 --> Severity: Notice --> Undefined variable: all_employement_access /var/www/html/application/views/admin/layout/admin_sidebar.php 91
+ERROR - 2022-11-08 12:25:58 --> Severity: Warning --> fsockopen(): unable to connect to alerts.esds.co.in:26 (Connection timed out) /var/www/html/system/libraries/Email.php 2069
+ERROR - 2022-11-08 12:57:24 --> Severity: Notice --> Undefined variable: all_employement_access /var/www/html/application/views/admin/layout/admin_sidebar.php 91
+ERROR - 2022-11-08 12:57:51 --> Severity: Notice --> Undefined variable: all_employement_access /var/www/html/application/views/admin/layout/admin_sidebar.php 91
+ERROR - 2022-11-08 12:57:51 --> Severity: Notice --> Undefined index: area_of_operation /var/www/html/application/views/admin/leads/lead_list.php 19
+ERROR - 2022-11-08 12:57:51 --> Severity: Notice --> Undefined index: start_date /var/www/html/application/views/admin/leads/lead_list.php 19
+ERROR - 2022-11-08 12:57:51 --> Severity: Notice --> Undefined index: end_date /var/www/html/application/views/admin/leads/lead_list.php 19
+ERROR - 2022-11-08 12:57:51 --> Severity: Notice --> Undefined index: start_date /var/www/html/application/views/admin/leads/lead_list.php 64
+ERROR - 2022-11-08 12:57:51 --> Severity: Notice --> Undefined index: end_date /var/www/html/application/views/admin/leads/lead_list.php 70
+ERROR - 2022-11-08 12:58:08 --> Severity: Notice --> Undefined variable: all_employement_access /var/www/html/application/views/admin/layout/admin_sidebar.php 91
+ERROR - 2022-11-08 12:58:16 --> Severity: Notice --> Undefined variable: all_employement_access /var/www/html/application/views/admin/layout/admin_sidebar.php 91
+ERROR - 2022-11-08 12:58:29 --> Severity: Notice --> Undefined variable: all_employement_access /var/www/html/application/views/admin/layout/admin_sidebar.php 91
+ERROR - 2022-11-08 12:58:37 --> Severity: Notice --> Undefined variable: all_employement_access /var/www/html/application/views/admin/layout/admin_sidebar.php 91
+ERROR - 2022-11-08 12:58:54 --> Severity: Notice --> Undefined variable: all_employement_access /var/www/html/application/views/admin/layout/admin_sidebar.php 91
+ERROR - 2022-11-08 12:59:40 --> Severity: Notice --> Undefined variable: all_employement_access /var/www/html/application/views/admin/layout/admin_sidebar.php 91
+ERROR - 2022-11-08 13:04:28 --> Severity: Notice --> Undefined variable: all_employement_access /var/www/html/application/views/admin/layout/admin_sidebar.php 91
